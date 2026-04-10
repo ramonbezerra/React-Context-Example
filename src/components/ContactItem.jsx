@@ -1,8 +1,12 @@
-export const ContactItem = ({ name, theme }) => {
-  let currentLocation = null;
+import React, { useContext } from 'react';
+import { ThemeContext } from '../context/ThemeContext';
+
+export const ContactItem = ({ name }) => {
+  // Destructuring para extrair apenas a propriedade theme (Instrução)
+  const { theme } = useContext(ThemeContext);
 
   return (
-    <div>
+    <div className={`contact-item ${theme}`}>
       {name}
     </div>
   );
