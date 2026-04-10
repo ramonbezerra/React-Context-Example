@@ -1,11 +1,14 @@
+import React from 'react';
 import { ContactsList } from './ContactsList';
+import { ThemeSwitcher } from './ThemeSwitcher'; // Importação do novo componente
 
-export const ContactsSection = ({ contacts, name, theme }) => {
+export const ContactsSection = ({ contacts, name }) => {
   return (
     <div>
       <h2>{name}</h2>
-      <ContactsList contacts={contacts} theme={theme} />
+      {/* Renderizado imediatamente após a tag h2 (Instrução) */}
+      <ThemeSwitcher />
+      <ContactsList contacts={contacts} />
     </div>
   );
 };
-
