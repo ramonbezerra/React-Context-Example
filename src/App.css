@@ -12,3 +12,10 @@
   background: white;
   color: #111;
 }
+
+div.theme-dark,
+div.theme-light {
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+}
